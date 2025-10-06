@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ingreso al Aplicativo</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>Ingreso al Aplicativo</h2>
+
+        <form id="formIngreso">
+            <label for="usuario">Usuario:</label>
+            <input type="text" id="usuario" required>
+
+            <label for="contrasena">Contraseña:</label>
+            <input type="password" id="contrasena" required>
+
+            <button type="submit">Ingresar</button>
+        </form>
+
+        <div id="mensajeError"></div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

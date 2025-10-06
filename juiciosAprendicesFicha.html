@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juicios Evaluativos</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <header class="usuario-header">
+        <p>Usuario activo: <span id="nombreUsuario"></span></p>
+        <button id="btnSalir">Salir</button>
+    </header>
+
+    <main class="contenedor">
+        <h2>Evaluación de Aprendiz</h2>
+
+        <div class="selector">
+            <div>
+                <label for="selectFicha">Selección Ficha:</label>
+                <select id="selectFicha">
+                    <option value="">-- seleccionar ficha --</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="selectAprendiz">Aprendiz:</label>
+                <select id="selectAprendiz">
+                    <option value="">-- seleccionar aprendiz --</option>
+                </select>
+            </div>
+        </div>
+
+        <section id="resumenJuicios" class="resumen">
+        </section>
+
+        <section class="tabla-container">
+            <h3>Juicios por Competencia</h3>
+            <table id="tablaJuicios"></table>
+        </section>
+
+        <footer>
+            <p>Elaborado por: Jorge Luis Crucerira Molina</p>
+            <p>Tecnólogo en Análisis y Desarrollo de Software</p>
+            <p>FICHA 3064975</p>
+        </footer>
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
